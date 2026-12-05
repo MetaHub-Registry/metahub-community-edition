@@ -4,6 +4,12 @@
 
 MetaHub is a registry that takes the context of a user into account to deliver the best suited container image.
 
+Part of [MetaHub Registry](https://github.com/MetaHub-Registry) — a profile-aware
+OCI registry.
+[Documentation](https://docs.metahub-registry.org/) ·
+[Quickstart](https://docs.metahub-registry.org/quickstart/)
+
+
 ## Community Edition **BETA**
 
 GitOps driven set of manifest collections and profiles to drive the **BETA** version of *MetaHub Community Edition*. The goal is to define collection of commonly used and public container images, for everyone to use.
